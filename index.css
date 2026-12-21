@@ -1,0 +1,21 @@
+:root {
+  --accent: #9b6DFF;
+  --background: #080808;
+  --text: white;
+}
+body {
+  background-color: var(--background);
+  color: var(--text);
+}
+  h1, h2 {
+    color: var(--accent);
+  }
+  aside {
+    width: 250px;
+    flex-shrink: 0;
+    background-color: #121212;
+    padding: 20px;
+  }
+.layout {
+  display: flex;
+}
