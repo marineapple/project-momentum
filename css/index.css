@@ -18,7 +18,7 @@ body {
     font-family: "Archivo", Impact, sans-serif;
     font-weight: 900;
     text-transform: uppercase;
-    letter-spacing: -0.02em;
+    -webkit-text-stroke: 1.5px;
   }
   aside {
     width: 250px;
